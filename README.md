@@ -5,4 +5,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/AdluriPriyanka/leetcode/tree/master/0008-string-to-integer-atoi) |
+| [0049-group-anagrams](https://github.com/AdluriPriyanka/leetcode/tree/master/0049-group-anagrams) |
+## Array
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/AdluriPriyanka/leetcode/tree/master/0049-group-anagrams) |
+## Hash Table
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/AdluriPriyanka/leetcode/tree/master/0049-group-anagrams) |
+## Sorting
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/AdluriPriyanka/leetcode/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
